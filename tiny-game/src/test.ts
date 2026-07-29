@@ -112,4 +112,10 @@ function findEnemyById(
     return enemies.find(enemy => enemy.id === id);
 }
 
-console.log(findEnemyById(enemies1, 1));
+//-------------------------------------- EXPLICIT TYPE NARROWING -------------------------
+// const enemy = findEnemyById(enemies1, 1);
+// if(enemy){
+//     console.log(enemy.name);
+// }
+//----------------------------------------------------------------------------------------
+console.log(findEnemyById(enemies1, 222)?.name);
