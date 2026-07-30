@@ -1,0 +1,5 @@
+"I'm currently working as a Software Development Engineer at WRKS Games, where I contribute to the development of mobile games from feature implementation through production. Over the last couple of years I've worked across game development, educational software and web applications, primarily using Unity and C#. I've built gameplay systems, backend integrations and performance improvements, while also collaborating in Agile teams.
+
+More recently I've been expanding into browser technologies. Professionally I've worked with Angular, TypeScript, HTML and CSS to improve website performance, and in my personal time I'm building a browser-based level editor using Three.js and React Three Fiber that exports scene data into Unity and Unreal.
+
+Outside of work I enjoy exploring graphics programming, Linux and networking because they help me become a better engineer overall. What attracted me to this role is the opportunity to combine my background in gameplay programming with browser technologies, while continuing to learn from an experienced web game team."
